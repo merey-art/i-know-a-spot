@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+}
+
+@keyframes memory-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-0.6deg);
+  }
+  50% {
+    transform: translate3d(12px, -16px, 0) rotate(0.5deg);
+  }
+}
+
+@keyframes memory-drift-alt {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0.45deg);
+  }
+  50% {
+    transform: translate3d(-14px, 12px, 0) rotate(-0.55deg);
+  }
+}
+
+.memory-float {
+  animation: memory-drift 7.5s ease-in-out infinite;
+}
+
+.memory-float-alt {
+  animation: memory-drift-alt 8.8s ease-in-out infinite;
+}
+
+html {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: auto;
+  height: 100%;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
